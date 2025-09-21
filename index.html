@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List Toggle</title>
+    <style>
+      .done {
+        text-decoration: line-through solid red 3px;
+        color: blue;
+        font-size: 3rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Web Development Roadmap</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+      <li>React</li>
+      <li>Node js</li>
+    </ul>
+    <script>
+      const listItems = document.querySelectorAll("ul li");
+      listItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          item.classList.toggle("done");
+        });
+      });
+    </script>
+  </body>
+</html>
